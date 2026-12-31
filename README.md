@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Muhammad Zain ul Abideen | Robotics and Applied AI Engineer" width="100%" />
+  <img src="./assets/banner.svg" alt="Muhammad Zain ull Abideen | Robotics and Applied AI Engineer" width="100%" />
 
   <br/><br/>
 
