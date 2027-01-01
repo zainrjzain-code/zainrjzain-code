@@ -3,7 +3,8 @@
 
   <br/><br/>
 
-  <a href="https://zainrjzain-code.github.io/portfolio/"><img src="https://img.shields.io/badge/Live_Portfolio-Visit_Showcase-D4AF37?style=for-the-badge&logo=googlechrome&logoColor=040B16" alt="Live Portfolio" /></a>
+  <a href="https://zainrjzain-code.github.io/portfolio/"><img src="https://img.shields.io/badge/Live_3D_Portfolio-Visit_Showcase-C73E3E?style=for-the-badge&logo=googlechrome&logoColor=F5F0EB" alt="Live 3D Portfolio" /></a>
+  <a href="https://zainrjzain-code.github.io/portfolio/Muhammad_Zain_ull_Abideen_Robotics_AI_CV.pdf"><img src="https://img.shields.io/badge/Download_CV-1_Page_PDF-1C1C1C?style=for-the-badge&logo=adobeacrobatreader&logoColor=C73E3E" alt="Download CV PDF" /></a>
   <a href="https://ummah-watch.vercel.app"><img src="https://img.shields.io/badge/Ummah_Watch-Live_Platform-00C896?style=for-the-badge&logo=vercel&logoColor=040B16" alt="Ummah Watch Live" /></a>
   <a href="mailto:zainrjzain@gmail.com"><img src="https://img.shields.io/badge/Email-zainrjzain%40gmail.com-00D8FF?style=for-the-badge&logo=gmail&logoColor=040B16" alt="Email" /></a>
 </div>
@@ -35,13 +36,13 @@ I design and verify modular **ROS 2 robotics systems**, **sensor safety pipeline
 
 <br/>
 
-### Flagship Robotics & Assistive Hardware Projects
+### Flagship Robotics &amp; Assistive Hardware Projects
 
 <table>
   <thead>
     <tr>
       <th align="left" width="28%">System</th>
-      <th align="left" width="52%">Engineering Architecture & Verification</th>
+      <th align="left" width="52%">Engineering Architecture &amp; Verification</th>
       <th align="center" width="20%">Repository</th>
     </tr>
   </thead>
@@ -66,13 +67,13 @@ I design and verify modular **ROS 2 robotics systems**, **sensor safety pipeline
 
 <br/>
 
-### Applied AI Platforms & Deep Learning Systems
+### Applied AI Platforms &amp; Deep Learning Systems
 
 <table>
   <thead>
     <tr>
       <th align="left" width="28%">Platform</th>
-      <th align="left" width="52%">Scope & Capabilities</th>
+      <th align="left" width="52%">Scope &amp; Capabilities</th>
       <th align="center" width="20%">Links</th>
     </tr>
   </thead>
@@ -111,7 +112,7 @@ I design and verify modular **ROS 2 robotics systems**, **sensor safety pipeline
   <tbody>
     <tr>
       <td width="26%"><strong>Robotics &amp; Simulation</strong></td>
-      <td>ROS 2 Humble, <code>rclpy</code>, Gazebo Classic 11, URDF &amp; Xacro, 2D LiDAR Perception, Custom <code>.msg</code> &amp; <code>.srv</code> Interfaces, Sensor QoS, Watchdog Safety Systems</td>
+      <td>ROS 2 Humble, <code>rclpy</code>, Gazebo Classic 11, RViz2, URDF &amp; Xacro, 2D LiDAR Perception, Custom <code>.msg</code> &amp; <code>.srv</code> Interfaces, Sensor QoS, Watchdog Safety Systems</td>
     </tr>
     <tr>
       <td><strong>Vision &amp; Machine Learning</strong></td>
